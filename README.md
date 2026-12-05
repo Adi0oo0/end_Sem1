@@ -6,8 +6,8 @@ A comprehensive progress tracker for all 30 laboratory experiments. Use the GitH
 
 ## 📊 Overall Progress Summary
 - **Total Experiments:** 30
-- **Total Individual Tasks:** 74
-- **Completed:** 0 / 74
+- **Total Individual Tasks:** 82
+- **Completed:** 6 / 82
 
 ---
 
@@ -15,15 +15,15 @@ A comprehensive progress tracker for all 30 laboratory experiments. Use the GitH
 
 ### Module 1: Environment & Basics
 
-- [ ] **Experiment 1 – GCC Compiler & Linux Environment**
-  - [ ] **1a.** Familiarization with Linux terminal commands (`ls`, `cd`, `mkdir`, `nano`/`vim`, `cat`, `rm`).
-  - [ ] **1b.** Compilation & execution cycle using GCC (`gcc main.c -o main && ./main`).
+- [✔️] **Experiment 1 – GCC Compiler & Linux Environment**
+  - [✔️] **1a.** Familiarization with Linux terminal commands (`ls`, `cd`, `mkdir`, `nano`/`vim`, `cat`, `rm`).
+  - [✔️] **1b.** Compilation & execution cycle using GCC (`gcc main.c -o main && ./main`).
  
-- [ ] **Experiment 2 – Compile–Link–Execute Cycle ("Hello, World!")**
-  - [ ] **2a.** Preprocessing stage: `gcc -E main.c -o main.i`
-  - [ ] **2b.** Compilation stage: `gcc -S main.i -o main.s`
-  - [ ] **2c.** Assembly stage: `gcc -c main.s -o main.o`
-  - [ ] **2d.** Linking stage: `gcc main.o -o main`
+- [✔️] **Experiment 2 – Compile–Link–Execute Cycle ("Hello, World!")**
+  - [✔️] **2a.** Preprocessing stage: `gcc -E main.c -o main.i`
+  - [✔️] **2b.** Compilation stage: `gcc -S main.i -o main.s`
+  - [✔️] **2c.** Assembly stage: `gcc -c main.s -o main.o`
+  - [✔️] **2d.** Linking stage: `gcc main.o -o main`
 
 - [ ] **Experiment 3 – Basic Input / Output & Math Basics**
   - [ ] **3a.** Formatted I/O: Read and print an `int`, `float`, and `char` (`scanf` / `printf`).
