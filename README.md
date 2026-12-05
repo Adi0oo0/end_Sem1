@@ -25,10 +25,10 @@ A comprehensive progress tracker for all 30 laboratory experiments. Use the GitH
   - [✔️] **2c.** Assembly stage: `gcc -c main.s -o main.o`
   - [✔️] **2d.** Linking stage: `gcc main.o -o main`
 
-- [ ] **Experiment 3 – Basic Input / Output & Math Basics**
-  - [ ] **3a.** Formatted I/O: Read and print an `int`, `float`, and `char` (`scanf` / `printf`).
-  - [ ] **3b.** Financial Math: Compute Simple Interest and Compound Interest ($A = P(1 + r/n)^{nt}$).
-  - [ ] **3c.** Temperature Conversion: Celsius to Fahrenheit and Fahrenheit to Celsius.
+- [✔️] **Experiment 3 – Basic Input / Output & Math Basics**
+  - [✔️] **3a.** Formatted I/O: Read and print an `int`, `float`, and `char` (`scanf` / `printf`).
+  - [✔️] **3b.** Financial Math: Compute Simple Interest and Compound Interest ($A = P(1 + r/n)^{nt}$).
+  - [✔️] **3c.** Temperature Conversion: Celsius to Fahrenheit and Fahrenheit to Celsius.
 
 - [ ] **Experiment 4 – Mathematical Programs & Operators**
   - [ ] **4a.** Triangle Area: Heron's formula and $\frac{1}{2} \times \text{base} \times \text{height}$.
