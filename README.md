@@ -6,8 +6,8 @@ A comprehensive progress tracker for all 30 laboratory experiments. Use the GitH
 
 ## 📊 Overall Progress Summary
 - **Total Experiments:** 30
-- **Total Individual Tasks:** 82
-- **Completed:** 6 / 82
+- **Total Individual Tasks:** 81
+- **Completed:** 6 / 81
 
 ---
 
@@ -31,9 +31,8 @@ A comprehensive progress tracker for all 30 laboratory experiments. Use the GitH
   - [✔️] **3c.** Temperature Conversion: Celsius to Fahrenheit and Fahrenheit to Celsius.
 
 - [ ] **Experiment 4 – Mathematical Programs & Operators**
-  - [ ] **4a.** Triangle Area: Heron's formula and $\frac{1}{2} \times \text{base} \times \text{height}$.
-  - [ ] **4b.** Variable Swapping: Swap two numbers without using a temporary variable (arithmetic or bitwise XOR).
-  - [ ] **4c.** Quadratic Solver: Find real and complex roots of $ax^2 + bx + c = 0$.
+  - [✔️] **4a.** Triangle Area: Heron's formula and $\frac{1}{2} \times \text{base} \times \text{height}$.
+  - [ ] **4b.** Quadratic Solver: Find real and complex roots of $ax^2 + bx + c = 0$.
 
 ---
 
