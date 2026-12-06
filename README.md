@@ -30,9 +30,9 @@ A comprehensive progress tracker for all 30 laboratory experiments. Use the GitH
   - [✔️] **3b.** Financial Math: Compute Simple Interest and Compound Interest ($A = P(1 + r/n)^{nt}$).
   - [✔️] **3c.** Temperature Conversion: Celsius to Fahrenheit and Fahrenheit to Celsius.
 
-- [ ] **Experiment 4 – Mathematical Programs & Operators**
+- [✔️] **Experiment 4 – Mathematical Programs & Operators**
   - [✔️] **4a.** Triangle Area: Heron's formula and $\frac{1}{2} \times \text{base} \times \text{height}$.
-  - [ ] **4b.** Quadratic Solver: Find real and complex roots of $ax^2 + bx + c = 0$.
+  - [✔️] **4b.** Quadratic Solver: Find real and complex roots of $ax^2 + bx + c = 0$.
 
 ---
 
